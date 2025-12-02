@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Calculator</title>
+</head>
+<body>
+    <h1>Test Calculator</h1>
+    <div id="display">0</div>
+    <button id="test-btn">Test Button</button>
+
+    <script>
+        console.log('Test script loaded');
+
+        const display = document.getElementById('display');
+        const button = document.getElementById('test-btn');
+
+        console.log('Display element:', display);
+        console.log('Button element:', button);
+
+        if (button && display) {
+            button.addEventListener('click', () => {
+                console.log('Test button clicked');
+                display.textContent = 'Button Works!';
+            });
+            console.log('Event listener added');
+        } else {
+            console.error('Elements not found');
+        }
+    </script>
+</body>
+</html>

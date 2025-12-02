@@ -1,0 +1,50 @@
+{
+  "name": "avengers-scientific-calculator",
+  "version": "1.0.0",
+  "description": "A powerful scientific calculator with Avengers superhero theme",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000 || python -m SimpleHTTPServer 8000",
+    "dev": "npm run start",
+    "build": "echo 'No build step required for static site'",
+    "test": "echo 'No automated tests configured'",
+    "lint": "eslint script.js || echo 'ESLint not configured'",
+    "format": "prettier --write .",
+    "deploy": "gh-pages -d .",
+    "preview": "open index.html || start index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/avengers-calculator.git"
+  },
+  "keywords": [
+    "calculator",
+    "scientific-calculator",
+    "avengers",
+    "spiderman",
+    "ironman",
+    "web-app",
+    "javascript",
+    "html5",
+    "css3"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/avengers-calculator/issues"
+  },
+  "homepage": "https://yourusername.github.io/avengers-calculator/",
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "gh-pages": "^6.1.1",
+    "prettier": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not ie 11"
+  ]
+}

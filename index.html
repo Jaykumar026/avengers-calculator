@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avengers Scientific Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <noscript>Font loading failed - using fallback fonts</noscript>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🕷️⚡ Avengers Scientific Calculator</h1>
+            <div class="subtitle">Heroes United - Precision meets Power</div>
+        </header>
+
+        <div class="calculator">
+            <div class="display-container">
+                <div class="display" id="display">0</div>
+                <div class="display-overlay"></div>
+            </div>
+
+            <div class="mode-toggle">
+                <button class="mode-btn active" data-mode="basic">Basic</button>
+                <button class="mode-btn" data-mode="scientific">Scientific</button>
+            </div>
+
+            <div class="buttons" id="basic-buttons">
+                <button class="btn clear" data-action="clear">AC</button>
+                <button class="btn delete" data-action="delete">DEL</button>
+                <button class="btn operator" data-action="operator">%</button>
+                <button class="btn operator" data-action="operator">/</button>
+
+                <button class="btn number" data-action="number">7</button>
+                <button class="btn number" data-action="number">8</button>
+                <button class="btn number" data-action="number">9</button>
+                <button class="btn operator" data-action="operator">*</button>
+
+                <button class="btn number" data-action="number">4</button>
+                <button class="btn number" data-action="number">5</button>
+                <button class="btn number" data-action="number">6</button>
+                <button class="btn operator" data-action="operator">-</button>
+
+                <button class="btn number" data-action="number">1</button>
+                <button class="btn number" data-action="number">2</button>
+                <button class="btn number" data-action="number">3</button>
+                <button class="btn operator" data-action="operator">+</button>
+
+                <button class="btn number zero" data-action="number">0</button>
+                <button class="btn number" data-action="number">.</button>
+                <button class="btn equals" data-action="calculate">=</button>
+            </div>
+
+            <div class="buttons scientific-buttons" id="scientific-buttons" style="display: none;">
+                <!-- Row 1: Memory and Constants -->
+                <button class="btn memory" data-action="memory-clear">MC</button>
+                <button class="btn memory" data-action="memory-recall">MR</button>
+                <button class="btn memory" data-action="memory-store">MS</button>
+                <button class="btn memory" data-action="memory-add">M+</button>
+                <button class="btn constant" data-action="constant" data-value="pi">π</button>
+                <button class="btn constant" data-action="constant" data-value="e">e</button>
+
+                <!-- Row 2: Trigonometric Functions -->
+                <button class="btn function" data-action="function" data-function="sin">sin</button>
+                <button class="btn function" data-action="function" data-function="cos">cos</button>
+                <button class="btn function" data-action="function" data-function="tan">tan</button>
+                <button class="btn function" data-action="function" data-function="asin">sin⁻¹</button>
+                <button class="btn function" data-action="function" data-function="acos">cos⁻¹</button>
+                <button class="btn function" data-action="function" data-function="atan">tan⁻¹</button>
+
+                <!-- Row 3: Logarithmic Functions -->
+                <button class="btn function" data-action="function" data-function="log">log</button>
+                <button class="btn function" data-action="function" data-function="ln">ln</button>
+                <button class="btn function" data-action="function" data-function="log10">log₁₀</button>
+                <button class="btn function" data-action="function" data-function="exp">eˣ</button>
+                <button class="btn function" data-action="function" data-function="pow">xʸ</button>
+                <button class="btn function" data-action="function" data-function="sqrt">√</button>
+
+                <!-- Row 4: Advanced Functions -->
+                <button class="btn function" data-action="function" data-function="square">x²</button>
+                <button class="btn function" data-action="function" data-function="cube">x³</button>
+                <button class="btn function" data-action="function" data-function="factorial">n!</button>
+                <button class="btn function" data-action="function" data-function="reciprocal">1/x</button>
+                <button class="btn operator" data-action="operator">(</button>
+                <button class="btn operator" data-action="operator">)</button>
+
+                <!-- Row 5: Basic Operations -->
+                <button class="btn clear" data-action="clear">AC</button>
+                <button class="btn delete" data-action="delete">DEL</button>
+                <button class="btn operator" data-action="operator">%</button>
+                <button class="btn operator" data-action="operator">/</button>
+                <button class="btn operator" data-action="operator">*</button>
+                <button class="btn operator" data-action="operator">-</button>
+
+                <!-- Row 6: Numbers and Equals -->
+                <button class="btn number" data-action="number">7</button>
+                <button class="btn number" data-action="number">8</button>
+                <button class="btn number" data-action="number">9</button>
+                <button class="btn operator" data-action="operator">+</button>
+                <button class="btn number" data-action="number">4</button>
+                <button class="btn number" data-action="number">5</button>
+                <button class="btn number" data-action="number">6</button>
+                <button class="btn number" data-action="number">1</button>
+                <button class="btn number" data-action="number">2</button>
+                <button class="btn number" data-action="number">3</button>
+                <button class="btn number" data-action="number">0</button>
+                <button class="btn number" data-action="number">.</button>
+                <button class="btn equals" data-action="calculate">=</button>
+            </div>
+        </div>
+
+        <div class="blood-splatters">
+            <div class="splatter splatter-1"></div>
+            <div class="splatter splatter-2"></div>
+            <div class="splatter splatter-3"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
